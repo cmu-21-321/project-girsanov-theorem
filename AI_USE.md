@@ -29,7 +29,7 @@ Model: Claude Opus 5.5.
 
 **Definitions (drafted by AI, reviewed and improved upon by me).**
 - `Girsanov/Basic.lean`: `tiltWeight`, `canonicalDensity` (as a product of `tiltWeight`s)
-  and `incrementLaw` (as an `abbrev`). After course-staff feedback on our definitions,
+  and `incrementLaw` (as an `abbrev`). After outside feedback on our definitions,
   Claude proposed this design and drafted the Lean code; I checked each definition against
   the mathematics, tested it with API lemmas, and adopted it.
 - The statement of `pi_withDensity` in `Girsanov/DensityTransfer.lean`, including the change
@@ -59,10 +59,10 @@ Model: Claude Opus 5.5.
 
 **Code**
 - Helped refine/bounce back ideas in idea generation and design decision phases of the project. (I would criticize and question Claude, and it would refine its ideas until reaching conclusion)
-- Helped outline basic definitations, lemmas, and theorems, as well as approve proofs such that they were the most simple. 
+- Helped outline basic definitions, lemmas, and theorems, as well as approve proofs such that they were the most simple. 
 
 **Report and video.**
-- Help restructure second draft, with my discretion and HITL feedback for every text generation. Claude helped with LATEX formatting.
+- Help restructure second draft, with my discretion and HITL feedback for every text generation. Claude helped with LaTeX formatting.
 - Created the HTML file and slideshow draft containing supportive visuals. Claude is good at creating beautiful HTML files, which made it more appealing and motivating when preparing the video script.
 
 ## Hagen
